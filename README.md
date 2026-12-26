@@ -79,7 +79,6 @@ Measured in December 2026. Scores can change over time.
 Security Headers and Mozilla Observatory both rate the site **A+**.
 
 ## Author
-
-Designed and developed by **Şeyma Kelleci**, with Claude as a coding assistant.
+Designed and developed by **Şeyma Kelleci**.
 
 [Portfolio](https://seymakelleci.com) · [LinkedIn](https://www.linkedin.com/in/%C5%9Feyma-k-411530249) · [GitHub](https://github.com/symkllci)
