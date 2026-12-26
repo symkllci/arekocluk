@@ -1,89 +1,89 @@
 # AreKoçluk
 
-Website and admin panel for an exam coaching practice in Ankara, Türkiye. Students and parents see what is offered and get in touch, and the coach manages the content without touching code.
+Ankara'daki bir sınav koçluğu için web sitesi ve yönetim paneli. Öğrenciler ve veliler sunulan hizmetleri görüp iletişime geçiyor, koç da içeriği koda dokunmadan yönetiyor.
 
-**Live site: [arekocluk.com](https://arekocluk.com)**
+**Canlı site: [arekocluk.com](https://arekocluk.com)**
 
-![AreKoçluk home page](screenshots/home.png)
+![AreKoçluk ana sayfası](screenshots/home.png)
 
-> This repository presents the project. The site is in use by a client, so the source code is private.
+> Bu repo projeyi tanıtır. Site bir müşteri tarafından kullanıldığı için kaynak kod gizlidir.
 
-## The problem
+## Sorun
 
-The coach had no website and handled everything by hand. The first version was a simple page to introduce the services. It grew into a full admin panel, so blog posts, announcements and camps no longer need a developer.
+Koçun web sitesi yoktu ve her işi elle yürütüyordu. İlk sürüm, hizmetleri tanıtan basit bir sayfaydı. Zamanla tam bir yönetim paneline dönüştü. Artık blog yazısı, duyuru ve kamp eklemek için yazılımcı gerekmiyor.
 
-## What it includes
+## Neler içeriyor?
 
-**For visitors**
+**Ziyaretçiler için**
 
-- Services and exam guides with category filters
-- Camps grouped as upcoming, ongoing and completed
-- Blog and announcements with share previews
-- Pomodoro timer and study tracker that keep their data in the browser
-- Contact form and student reviews, both protected by a CAPTCHA
-- Light and dark theme, responsive layout
+- Kategori filtreli hizmetler ve sınav rehberleri
+- Yaklaşan, devam eden ve tamamlanan kamplar
+- Paylaşım önizlemeli blog ve duyurular
+- Verileri tarayıcıda tutan Pomodoro zamanlayıcı ve etüt takibi
+- CAPTCHA korumalı iletişim formu ve öğrenci yorumları
+- Açık ve koyu tema, mobil uyumlu tasarım
 
-**For the coach**
+**Koç için**
 
-- Admin panel for services, camps, blog, announcements, exam guides, reviews and statistics
-- Rich text editor that cleans pasted content before it is saved
-- Cover images resized to 1200x630 automatically
-- Contact inbox with status tracking, plus instant Telegram notifications
-- Reviews go live only after approval
+- Hizmet, kamp, blog, duyuru, sınav rehberi, yorum ve istatistikler için yönetim paneli
+- Yapıştırılan içeriği kaydetmeden önce temizleyen metin editörü
+- Kapak görsellerini otomatik olarak 1200x630 boyutuna getirme
+- Durum takipli mesaj kutusu ve anlık Telegram bildirimi
+- Yalnızca onaydan sonra yayınlanan yorumlar
 
-## Screenshots
+## Ekran görüntüleri
 
-| Services | Exam guide |
+| Hizmetler | Sınav rehberi |
 |---|---|
-| ![Services page](screenshots/services.png) | ![Exam guide page](screenshots/exam-guide.png) |
+| ![Hizmetler sayfası](screenshots/services.png) | ![Sınav rehberi sayfası](screenshots/exam-guide.png) |
 
-| Camps | Study tools |
+| Kamplar | Çalışma araçları |
 |---|---|
-| ![Camps page](screenshots/camps.png) | ![Pomodoro timer](screenshots/tools.png) |
+| ![Kamplar sayfası](screenshots/camps.png) | ![Pomodoro zamanlayıcı](screenshots/tools.png) |
 
-## Built with
+## Kullanılan teknolojiler
 
-| Area | Technology |
+| Alan | Teknoloji |
 |---|---|
 | Backend | ASP.NET Core 10 MVC, C# |
-| Database | SQL Server, Entity Framework Core |
-| Frontend | Razor, HTML, CSS, JavaScript |
-| Images | SkiaSharp |
-| Notifications | Telegram Bot API |
-| Hosting | Windows Server, IIS, Plesk |
+| Veritabanı | SQL Server, Entity Framework Core |
+| Ön yüz | Razor, HTML, CSS, JavaScript |
+| Görsel işleme | SkiaSharp |
+| Bildirimler | Telegram Bot API |
+| Barındırma | Windows Server, IIS, Plesk |
 
-## How it works
+## Nasıl çalışıyor?
 
 ```
-Browser → IIS → ASP.NET Core MVC → Entity Framework Core → SQL Server
-                       |
-                       └→ Telegram (new message alerts)
+Tarayıcı → IIS → ASP.NET Core MVC → Entity Framework Core → SQL Server
+                        |
+                        └→ Telegram (yeni mesaj bildirimi)
 ```
 
-## Problems I solved
+## Çözdüğüm sorunlar
 
-- **Missing share previews:** WebP covers did not appear in WhatsApp. Saving them as 1200x630 JPEG files fixed it.
-- **Scripts blocked by the security policy:** A strict Content Security Policy broke every inline event handler, so I moved them to `addEventListener`.
-- **Forms jumping to the top:** A wrong CAPTCHA reloaded the page. Sending the forms with AJAX keeps visitors where they were.
+- **Paylaşım önizlemesi çıkmıyordu:** WebP kapaklar WhatsApp'ta görünmüyordu. 1200x630 JPEG olarak kaydedince düzeldi.
+- **Güvenlik kuralı kodları engelledi:** Sıkı Content Security Policy, sayfa içine yazılmış olay kodlarını bozdu. Hepsini `addEventListener` ile yeniden bağladım.
+- **Formlar sayfayı başa atıyordu:** Yanlış CAPTCHA sayfayı yeniliyordu. Formları AJAX ile gönderince ziyaretçi kaldığı yerde kalıyor.
 
-## Results
+## Sonuçlar
 
-Measured in December 2026. Scores can change over time.
+Aralık 2026'da ölçüldü. Puanlar zamanla değişebilir.
 
-| Test | Mobile | Desktop |
+| Test | Mobil | Masaüstü |
 |---|---|---|
-| PageSpeed performance | 99 | 97 |
-| PageSpeed accessibility | 96 | 97 |
+| PageSpeed performans | 99 | 97 |
+| PageSpeed erişilebilirlik | 96 | 97 |
 | PageSpeed SEO | 100 | 100 |
 
-Security Headers and Mozilla Observatory both rate the site **A+**.
+Security Headers ve Mozilla Observatory testlerinin ikisinde de sitenin notu **A+**.
 
-## Author
+## Yazar
 
-Designed and developed by **Şeyma Kelleci**.
+**Şeyma Kelleci** tarafından tasarlandı ve geliştirildi.
 
-[Portfolio](https://seymakelleci.com) · [LinkedIn](https://www.linkedin.com/in/%C5%9Feyma-k-411530249) · [GitHub](https://github.com/symkllci)
+[Portfolyo](https://seymakelleci.com) · [LinkedIn](https://www.linkedin.com/in/%C5%9Feyma-k-411530249) · [GitHub](https://github.com/symkllci)
 
-## License and notes
+## Lisans ve notlar
 
-This project was made for AreKoçluk. The source code, client information and server configuration are private and not shared here. The brand name, logo and images belong to AreKoçluk.
+Bu proje AreKoçluk için yapıldı. Kaynak kod, müşteri bilgileri ve sunucu ayarları gizlidir, burada paylaşılmaz. Marka adı, logo ve görseller AreKoçluk'a aittir.
