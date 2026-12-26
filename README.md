@@ -79,6 +79,11 @@ Measured in December 2026. Scores can change over time.
 Security Headers and Mozilla Observatory both rate the site **A+**.
 
 ## Author
+
 Designed and developed by **Şeyma Kelleci**.
 
 [Portfolio](https://seymakelleci.com) · [LinkedIn](https://www.linkedin.com/in/%C5%9Feyma-k-411530249) · [GitHub](https://github.com/symkllci)
+
+## License and notes
+
+This project was made for AreKoçluk. The source code, client information and server configuration are private and not shared here. The brand name, logo and images belong to AreKoçluk.
