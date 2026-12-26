@@ -82,7 +82,7 @@ Security Headers ve Mozilla Observatory testlerinin ikisinde de sitenin notu **A
 
 **Şeyma Kelleci** tarafından tasarlandı ve geliştirildi.
 
-[Portfolyo](https://seymakelleci.com) · [LinkedIn](https://www.linkedin.com/in/%C5%9Feyma-k-411530249) · [GitHub](https://github.com/symkllci)
+[Portfolyo](https://seymakelleci.com) · [LinkedIn](https://www.linkedin.com/in/seymakelleci) · [GitHub](https://github.com/symkllci)
 
 ## Lisans ve notlar
 
